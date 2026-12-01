@@ -468,6 +468,8 @@ html[data-theme="dark"] .partner-logo.lg-electronics img {
   {% include simple-news-list.liquid limit=4 %}
 </div>
 
+{% include visitor_dashboard.liquid %}
+
 <div class="dolab-section">
   <h2 class="highlight-orange">Research Areas</h2>
   <div class="research-grid">
@@ -539,5 +541,3 @@ html[data-theme="dark"] .partner-logo.lg-electronics img {
     </a>
   </div>
 </div>
-
-{% include visitor_dashboard.liquid %}
