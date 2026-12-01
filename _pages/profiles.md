@@ -5,6 +5,7 @@ title: PEOPLE
 description: 
 nav: true
 nav_order: 7
+protect_photos: true
 ---
 
 <style>
@@ -44,9 +45,14 @@ nav_order: 7
   margin: 0 auto;
 }
 
-.people-card > picture {
+.people-photo-frame {
+  flex: 0 0 160px;
+  width: 160px;
+}
+
+.people-photo-frame > picture {
   display: block;
-  flex: 0 0 auto;
+  width: 100%;
 }
 
 .people-photo {
@@ -125,7 +131,8 @@ nav_order: 7
     flex-direction: column;
   }
 
-  .people-card > picture {
+  .people-photo-frame {
+    flex: 0 0 auto;
     width: 100%;
   }
 
@@ -149,7 +156,9 @@ nav_order: 7
   <div class="people-section-title">Professor</div>
 
   <div class="people-card professor">
-    {% include responsive_image.liquid path="/assets/img/DoheeKim.png" alt="Dohee Kim" class="people-photo" width="160" height="220" sizes="(max-width: 640px) 100vw, 160px" loading="eager" %}
+    <span class="people-photo-frame protected-photo">
+      {% include responsive_image.liquid path="/assets/img/DoheeKim.png" alt="Dohee Kim" class="people-photo" width="160" height="220" sizes="(max-width: 640px) 100vw, 160px" loading="eager" draggable="false" %}
+    </span>
 
     <div class="people-info">
       <div class="people-name">Dohee Kim</div>
@@ -168,7 +177,9 @@ nav_order: 7
   <div class="people-section-title">Researcher</div>
 
   <div class="people-card single">
-    {% include responsive_image.liquid path="/assets/img/jo_sangmin.jpg" alt="Sangmin Jo" class="people-photo" width="160" height="220" sizes="(max-width: 640px) 100vw, 160px" loading="lazy" %}
+    <span class="people-photo-frame protected-photo">
+      {% include responsive_image.liquid path="/assets/img/jo_sangmin.jpg" alt="Sangmin Jo" class="people-photo" width="160" height="220" sizes="(max-width: 640px) 100vw, 160px" loading="lazy" draggable="false" %}
+    </span>
 
     <div class="people-info">
       <div class="people-name">
@@ -196,7 +207,9 @@ nav_order: 7
   </div>
 
   <div class="people-card single">
-    {% include responsive_image.liquid path="/assets/img/hong_jinyoung.jpg" alt="Jinyoung Hong" class="people-photo" width="160" height="220" sizes="(max-width: 640px) 100vw, 160px" loading="lazy" %}
+    <span class="people-photo-frame protected-photo">
+      {% include responsive_image.liquid path="/assets/img/hong_jinyoung.jpg" alt="Jinyoung Hong" class="people-photo" width="160" height="220" sizes="(max-width: 640px) 100vw, 160px" loading="lazy" draggable="false" %}
+    </span>
 
     <div class="people-info">
       <div class="people-name">Jinyoung Hong</div>
@@ -214,7 +227,9 @@ nav_order: 7
   <div class="people-section-title">Master's Course</div>
 
   <div class="people-card single">
-    {% include responsive_image.liquid path="/assets/img/park_jaehyeon.jpg" alt="Jaehyeon Park" class="people-photo" width="160" height="220" sizes="(max-width: 640px) 100vw, 160px" loading="lazy" %}
+    <span class="people-photo-frame protected-photo">
+      {% include responsive_image.liquid path="/assets/img/park_jaehyeon.jpg" alt="Jaehyeon Park" class="people-photo" width="160" height="220" sizes="(max-width: 640px) 100vw, 160px" loading="lazy" draggable="false" %}
+    </span>
 
     <div class="people-info">
       <div class="people-name">Jaehyeon Park</div>
@@ -234,7 +249,9 @@ nav_order: 7
   <div class="people-grid">
 
     <div class="people-card">
-      {% include responsive_image.liquid path="/assets/img/moon_kyeongmin.png" alt="Kyeongmin Moon" class="people-photo" width="160" height="220" sizes="(max-width: 640px) 100vw, 160px" loading="lazy" %}
+      <span class="people-photo-frame protected-photo">
+        {% include responsive_image.liquid path="/assets/img/moon_kyeongmin.png" alt="Kyeongmin Moon" class="people-photo" width="160" height="220" sizes="(max-width: 640px) 100vw, 160px" loading="lazy" draggable="false" %}
+      </span>
 
       <div class="people-info">
         <div class="people-name">Kyeongmin Moon</div>
@@ -250,7 +267,9 @@ nav_order: 7
 
 
     <div class="people-card">
-      {% include responsive_image.liquid path="/assets/img/kim_yewon.jpg" alt="Yewon Kim" class="people-photo" width="160" height="220" sizes="(max-width: 640px) 100vw, 160px" loading="lazy" %}
+      <span class="people-photo-frame protected-photo">
+        {% include responsive_image.liquid path="/assets/img/kim_yewon.jpg" alt="Yewon Kim" class="people-photo" width="160" height="220" sizes="(max-width: 640px) 100vw, 160px" loading="lazy" draggable="false" %}
+      </span>
 
       <div class="people-info">
         <div class="people-name">Yewon Kim</div>
@@ -266,7 +285,9 @@ nav_order: 7
 
 
     <div class="people-card">
-      {% include responsive_image.liquid path="/assets/img/ha_ujin.jpg" alt="Ujin Ha" class="people-photo" width="160" height="220" sizes="(max-width: 640px) 100vw, 160px" loading="lazy" %}
+      <span class="people-photo-frame protected-photo">
+        {% include responsive_image.liquid path="/assets/img/ha_ujin.jpg" alt="Ujin Ha" class="people-photo" width="160" height="220" sizes="(max-width: 640px) 100vw, 160px" loading="lazy" draggable="false" %}
+      </span>
 
       <div class="people-info">
         <div class="people-name">Ujin Ha</div>
@@ -282,7 +303,9 @@ nav_order: 7
 
 
     <div class="people-card">
-      {% include responsive_image.liquid path="/assets/img/kim_hyebin.jpg" alt="Hyebin Kim" class="people-photo" width="160" height="220" sizes="(max-width: 640px) 100vw, 160px" loading="lazy" %}
+      <span class="people-photo-frame protected-photo">
+        {% include responsive_image.liquid path="/assets/img/kim_hyebin.jpg" alt="Hyebin Kim" class="people-photo" width="160" height="220" sizes="(max-width: 640px) 100vw, 160px" loading="lazy" draggable="false" %}
+      </span>
 
       <div class="people-info">
         <div class="people-name">Hyebin Kim</div>
@@ -298,7 +321,9 @@ nav_order: 7
 
 
     <div class="people-card">
-      {% include responsive_image.liquid path="/assets/img/kim_sunwoong.jpg" alt="Sunwoong Kim" class="people-photo" width="160" height="220" sizes="(max-width: 640px) 100vw, 160px" loading="lazy" %}
+      <span class="people-photo-frame protected-photo">
+        {% include responsive_image.liquid path="/assets/img/kim_sunwoong.jpg" alt="Sunwoong Kim" class="people-photo" width="160" height="220" sizes="(max-width: 640px) 100vw, 160px" loading="lazy" draggable="false" %}
+      </span>
 
       <div class="people-info">
         <div class="people-name">Sunwoong Kim</div>
