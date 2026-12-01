@@ -139,6 +139,12 @@ html[data-theme="dark"] {
   justify-content: flex-end;
 }
 
+.hero-right picture {
+  display: block;
+  width: 100%;
+  max-width: 900px;
+}
+
 .hero-right img {
   display: block;
   max-width: 900px;
@@ -437,7 +443,7 @@ html[data-theme="dark"] .partner-logo.lg-electronics img {
     </p>
   </div>
   <div class="hero-right">
-    <img src="{{ '/assets/img/dolab-logo-wide.png' | relative_url | bust_file_cache }}" alt="DOLab — Data Optimization Lab" width="1050" height="600">
+    {% include responsive_image.liquid path="/assets/img/dolab-logo-wide.png" alt="DOLab — Data Optimization Lab" width="1050" height="600" sizes="(max-width: 768px) 100vw, 540px" loading="eager" cache_bust=true %}
   </div>
 </div>
 
@@ -505,7 +511,9 @@ html[data-theme="dark"] .partner-logo.lg-electronics img {
   <h2 class="highlight-blue">Contact</h2>
   <div class="contact-box">
     <strong>Dohee Kim</strong><br>
-    Department of Artificial Intelligence Engineering, Changwon National University<br>
+    Department of Artificial Intelligence Engineering<br>
+    Glocal Advanced Institute of Science & Technology-Artificial Intelligence<br>
+    Changwon National University<br>
     Changwon, South Korea<br>
     kimdohee@changwon.ac.kr
   </div>
@@ -515,19 +523,21 @@ html[data-theme="dark"] .partner-logo.lg-electronics img {
       <span>CV</span>
     </a>
     <a class="dolab-social-link dolab-social-gmail" href="mailto:kimdohee@changwon.ac.kr">
-      <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/gmail.svg" alt="Gmail">
+      <img src="{{ '/assets/img/icons/gmail.svg' | relative_url }}" alt="Gmail" width="28" height="28" loading="lazy" decoding="async">
     </a>
     <a class="dolab-social-link dolab-social-linkedin" href="https://www.linkedin.com/in/dohee-kim-99a694305" target="_blank">
-      <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linkedin.svg" alt="LinkedIn">
+      <img src="{{ '/assets/img/icons/linkedin.svg' | relative_url }}" alt="LinkedIn" width="28" height="28" loading="lazy" decoding="async">
     </a>
     <a class="dolab-social-link dolab-social-scholar" href="https://scholar.google.com/citations?user=L6k7jvIAAAAJ" target="_blank">
-      <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/googlescholar.svg" alt="Google Scholar">
+      <img src="{{ '/assets/img/icons/googlescholar.svg' | relative_url }}" alt="Google Scholar" width="28" height="28" loading="lazy" decoding="async">
     </a>
     <a class="dolab-social-link dolab-social-orcid" href="https://orcid.org/0000-0002-8153-1422" target="_blank">
-      <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/orcid.svg" alt="ORCID">
+      <img src="{{ '/assets/img/icons/orcid.svg' | relative_url }}" alt="ORCID" width="28" height="28" loading="lazy" decoding="async">
     </a>
     <a class="dolab-social-link dolab-social-researchgate" href="https://www.researchgate.net/profile/Dohee-Kim-6" target="_blank">
-      <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/researchgate.svg" alt="ResearchGate">
+      <img src="{{ '/assets/img/icons/researchgate.svg' | relative_url }}" alt="ResearchGate" width="28" height="28" loading="lazy" decoding="async">
     </a>
   </div>
 </div>
+
+{% include visitor_dashboard.liquid %}

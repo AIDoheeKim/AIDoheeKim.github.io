@@ -12,7 +12,7 @@ related_posts: false
 
 📢 **Dr. Dohee Kim and Dr. Kyung-Hun Shin** are serving as Guest Editors for the special issue **“Advances in Mathematical Foundations of Deep Learning and Optimization”** in *Mathematics*. The submission deadline is **July 31, 2027**.
 
-<img src="{{ '/assets/img/banner_horizontal.png' | relative_url }}" alt="Mathematics special issue: Advances in Mathematical Foundations of Deep Learning and Optimization. Guest Editors: Dr. Dohee Kim and Dr. Kyung-Hun Shin. Submission deadline: July 31, 2027." class="img-fluid rounded mt-3" width="1200" height="630" loading="lazy">
+{% include responsive_image.liquid path="/assets/img/banner_horizontal.png" alt="Mathematics special issue: Advances in Mathematical Foundations of Deep Learning and Optimization. Guest Editors: Dr. Dohee Kim and Dr. Kyung-Hun Shin. Submission deadline: July 31, 2027." class="img-fluid rounded mt-3" width="1200" height="630" sizes="(max-width: 930px) 100vw, 900px" loading="lazy" %}
 
 ### About the Special Issue
 
