@@ -452,6 +452,17 @@
   ],
   "patents": [
     {
+      "date": "2026-11",
+      "name": "Method and Apparatus for Maritime Accident Risk Management of Naval Vessel Missions Using Large Language Models",
+      "records": [
+        {
+          "country": "KR",
+          "number": "10-2026-0245167",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
       "date": "2026-07",
       "name": "Correlation Recurrent Unit for Improving Prediction Performance of Time-Series Data and Correlation Recurrent Neural Network",
       "records": [
