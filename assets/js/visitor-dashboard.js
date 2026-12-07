@@ -60,7 +60,6 @@
     const monthlyEl = root.querySelector('.fp-metric__monthly-value');
     const flagsListEl = root.querySelector('.fp-flags__list');
     const flagsCountEl = root.querySelector('.fp-flags__count');
-    const trafficListEl = root.querySelector('.fp-traffic__list');
     const baseUrl = (root.dataset.baseurl || '').replace(/\/$/, '');
 
     if (!stage || typeof d3 === 'undefined' || !d3.geoOrthographic) {
@@ -355,65 +354,12 @@
       });
     }
 
-    function renderLiveTraffic(visits) {
-      if (!trafficListEl) return;
-      trafficListEl.replaceChildren();
-
-      const validVisits = (Array.isArray(visits) ? visits : []).filter(
-        function (v) {
-          return v && !v.is_bot;
-        }
-      );
-
-      if (!validVisits.length) {
-        const empty = document.createElement('div');
-        empty.className = 'fp-panel__empty';
-        empty.textContent = 'No recent visits yet.';
-        trafficListEl.appendChild(empty);
-        return;
-      }
-
-      validVisits.slice(0, 6).forEach(function (v) {
-        const item = document.createElement('div');
-        item.className = 'fp-traffic-row';
-
-        const flag = document.createElement('span');
-        flag.className = 'fp-traffic-row__flag';
-        flag.textContent = v.country_flag || '🌐';
-
-        const body = document.createElement('div');
-        body.className = 'fp-traffic-row__body';
-
-        const top = document.createElement('div');
-        top.className = 'fp-traffic-row__country';
-        top.textContent = v.country_name || v.country_code || 'Visitor';
-
-        const meta = document.createElement('div');
-        meta.className = 'fp-traffic-row__meta';
-        const page = v.landing_page || '/';
-        meta.textContent = page.length > 26 ? `${page.slice(0, 25)}…` : page;
-        meta.title = page;
-
-        body.append(top, meta);
-
-        const time = document.createElement('span');
-        time.className = 'fp-traffic-row__time';
-        time.textContent = v.relative_time || 'just now';
-
-        item.append(flag, body, time);
-        trafficListEl.appendChild(item);
-      });
-    }
-
     let centroidsCache = null;
 
     async function refreshStats() {
       try {
         const requests = [
-          fetch(`${ORIGIN}/api/public/site/${DOMAIN}`, { cache: 'no-store' }),
-          fetch(`${ORIGIN}/api/widget/traffic/${SITE_ID}`, {
-            cache: 'no-store'
-          })
+          fetch(`${ORIGIN}/api/public/site/${DOMAIN}`, { cache: 'no-store' })
         ];
         if (!centroidsCache) {
           requests.push(
@@ -427,7 +373,6 @@
         const responses = await Promise.all(requests);
         let idx = 0;
         const statsRes = responses[idx++];
-        const trafficRes = responses[idx++];
         const centroidsRes = !centroidsCache ? responses[idx++] : null;
         const landRes = !landData ? responses[idx++] : null;
 
@@ -478,18 +423,9 @@
             ).toLocaleString();
           }
         }
-
-        if (trafficRes && trafficRes.ok) {
-          const traffic = await trafficRes.json();
-          renderLiveTraffic(traffic.visits);
-        }
       } catch (err) {
         if (flagsListEl && !flagsListEl.childElementCount) {
           flagsListEl.innerHTML =
-            '<div class="fp-panel__empty">Temporarily unavailable</div>';
-        }
-        if (trafficListEl && !trafficListEl.childElementCount) {
-          trafficListEl.innerHTML =
             '<div class="fp-panel__empty">Temporarily unavailable</div>';
         }
       }
@@ -501,7 +437,7 @@
     rafId = requestAnimationFrame(animate);
     trackVisit().finally(refreshStats);
 
-    // Poll live stats & traffic every 30s while tab is visible
+    // Poll visitor statistics every 30s while the tab is visible
     setInterval(function () {
       if (document.visibilityState === 'visible') {
         refreshStats();
