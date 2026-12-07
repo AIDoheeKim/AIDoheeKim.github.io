@@ -32,7 +32,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "CV",
-          description: "Updated September 2026.",
+          description: "Updated December 7, 2026.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
@@ -144,6 +144,9 @@ ninja.data = [{
           section: "Projects",},{id: "projects-",
           title: '',
           description: "인간 중심 - 탄소 중립 글로벌 공급망 연구센터",
+          section: "Projects",},{id: "projects-",
+          title: '',
+          description: "산업통상자원부 바이오산업기반구축사업",
           section: "Projects",},{id: "projects-",
           title: '',
           description: "LG전자 글로벌대학기술센터 산학연구과제 (2차년도)",
