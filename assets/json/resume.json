@@ -56,7 +56,9 @@
       "startDate": "2026-08",
       "endDate": "",
       "summary": "M.AX Center for Regional Strategic Industries, RISE Project Group",
-      "highlights": []
+      "highlights": [
+        "Scheduled through February 2030."
+      ]
     },
     {
       "name": "Changwon National University",
@@ -137,6 +139,7 @@
       "startDate": "2019-03",
       "endDate": "2024-02",
       "courses": [
+        "GPA: 4.2 / 4.5",
         "Thesis: Deep Learning Models for Short-term and Long-term Time Series Forecasting (Advisor: Hyerim Bae)"
       ]
     },
@@ -181,7 +184,7 @@
     },
     {
       "semester": "Spring 2026",
-      "name": "Data Structures and Algorithm",
+      "name": "Data Structures and Algorithms",
       "code": "AIA1007",
       "level": "Undergraduate",
       "institution": "Changwon National University",
@@ -228,7 +231,7 @@
   "awards": [
     {
       "title": "Top Viewed Article, Wiley 2025",
-      "date": "2025",
+      "date": "2026-01",
       "awarder": "Journal of Forecasting",
       "summary": ""
     },
@@ -258,6 +261,14 @@
       "startDate": "2026-11-13",
       "endDate": "2026-11-14",
       "summary": ""
+    },
+    {
+      "organization": "Mathematics (MDPI)",
+      "position": "Guest Editor",
+      "startDate": "",
+      "endDate": "",
+      "summary": "Special issue: Advances in Mathematical Foundations of Deep Learning and Optimization",
+      "url": "https://www.mdpi.com/si/291456"
     },
     {
       "organization": "IEEE CASE 2026",
@@ -339,45 +350,378 @@
   ],
   "publications": [
     {
-      "name": "Correlation recurrent units: A novel neural architecture for improving the predictive performance of time-series data",
-      "publisher": "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)",
-      "releaseDate": "2023-09-26",
-      "url": "https://ieeexplore.ieee.org/document/10264112",
-      "summary": "Proposed a new neural architecture (CRU) that performs time-series decomposition within a neural cell and learns correlations between decomposition components. JCR Q1, Top 0.85%."
+      "category": "International",
+      "releaseDate": "2027",
+      "name": "Health indicator learning with high-dimensional shape constraint function: mitigating information loss in one-dimensional autoencoder latent spaces",
+      "publisher": "European Journal of Industrial Engineering",
+      "authors": "Park, H., Kim, M., Kim, D., Park, Y., & Bae, H.",
+      "summary": "Forthcoming.",
+      "url": "https://www.inderscience.com/info/ingeneral/forthcoming.php?jcode=ejie"
     },
     {
-      "name": "Long-term forecasting of maritime economics index using time-series decomposition and two-stage attention",
-      "publisher": "Journal of Forecasting",
-      "releaseDate": "2025-01-01",
-      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/for.3176",
-      "summary": "A hybrid framework for long-term prediction of container volume and Baltic Panamax Index using time-series decomposition and attention mechanisms. JCR Q1, Top 16.17%."
+      "category": "International",
+      "releaseDate": "2026",
+      "name": "Legacy Learning Strategy Based on Few-Shot Font Generation Models for Automatic Text Design",
+      "publisher": "Information Processing & Management, 63(6), 104721",
+      "authors": "Kim, Y., Jeong, S. C., Kim, D.†, & Sim, S.†",
+      "summary": "",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0306457326001123"
     },
     {
-      "name": "Deep learning framework for regional maritime collision risk assessment using CNN and Grad-CAM",
-      "publisher": "Ocean Engineering",
+      "category": "International",
+      "releaseDate": "2026",
+      "name": "Distributed Lag Transformer based on Time-Variable-Aware Learning for Explainable Multivariate Time Series Forecasting",
+      "publisher": "IEEE Access, 14, 115642-115664",
+      "authors": "Kim, Y.*, Kim, D.*, Kim, J., Sim, S.",
+      "summary": "",
+      "url": "https://doi.org/10.1109/ACCESS.2026.3713022"
+    },
+    {
+      "category": "International",
+      "releaseDate": "2026",
+      "name": "LURKER: Language Models for Unveiling Maritime Risks via Knowledge-Driven Event Forecasting and Reasoning",
+      "publisher": "ICIC Express Letters, 20(5), 543-552",
+      "authors": "Hong, S., Park, T., Kim, D., Jo, S., & Bae, H.†",
+      "summary": "",
+      "url": "https://doi.org/10.24507/icicel.20.05.543"
+    },
+    {
+      "category": "International",
+      "releaseDate": "2026",
+      "name": "Identifying Severity of Maritime Accidents Based on Weighted Kernel Density Estimation",
+      "publisher": "ICIC Express Letters, 20(4), 391-399",
+      "authors": "Jo, S., Kim, D., Hong, S., Park, T., Lee, C., & Bae, H.†",
+      "summary": "",
+      "url": "https://doi.org/10.24507/icicel.20.04.391"
+    },
+    {
+      "category": "International",
       "releaseDate": "2026-01-01",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0029801825031348",
-      "summary": "A regional collision risk assessment framework integrating AIS-derived traffic representations, CNNs, and explainable AI (Grad-CAM). JCR Q1, Top 3.08%."
+      "name": "Deep learning framework for regional maritime collision risk assessment using CNN and Grad-CAM",
+      "publisher": "Ocean Engineering, 343, 123452",
+      "authors": "Jo, S.*, Lee, G.*, Park, S., Heo, J., Kim, D., Sim, S.†, & Bae, H.†",
+      "summary": "A regional collision risk assessment framework integrating AIS-derived traffic representations, CNNs, and explainable AI (Grad-CAM). JCR Q1, Top 3.08%.",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0029801825031348"
+    },
+    {
+      "category": "International",
+      "releaseDate": "2025",
+      "name": "Continual Learning Approach With Adaptive Memory Mechanism for Predictive Process Monitoring in Dynamic Business Environments",
+      "publisher": "IEEE Access, 13, 206767-206783",
+      "authors": "Iman, A. N., Kamal, I. M., Kim, D., & Bae, H.†",
+      "summary": "",
+      "url": "https://doi.org/10.1109/ACCESS.2025.3636194"
+    },
+    {
+      "category": "International",
+      "releaseDate": "2025-01-01",
+      "name": "Long-term Forecasting of Maritime Economics Index using Time-series Decomposition and Two-stage Attention",
+      "publisher": "Journal of Forecasting, 44(1), 153-172",
+      "authors": "Kim, D., Lee, E., Kamal, I. M., & Bae, H.†",
+      "summary": "A hybrid framework for long-term prediction of container volume and Baltic Panamax Index using time-series decomposition and attention mechanisms. JCR Q1, Top 16.17%.",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/for.3176"
+    },
+    {
+      "category": "International",
+      "releaseDate": "2024",
+      "name": "Predictive Process Monitoring for Remaining Time Prediction with Transfer Learning",
+      "publisher": "ICIC Express Letters, 18(8), 851-858",
+      "authors": "Iman, A. N., Kamal, I. M., Ramadhan, M. H., Kim, D., Lee, Y., & Bae, H.†",
+      "summary": "",
+      "url": "https://doi.org/10.24507/icicel.18.08.851"
+    },
+    {
+      "category": "International",
+      "releaseDate": "2024",
+      "name": "Temporal Multi-Features Representation Learning-Based Clustering for Time-Series Data",
+      "publisher": "IEEE Access, 12, 87675-87690",
+      "authors": "Lee, J.*, Kim, D.*, & Sim, S.",
+      "summary": "",
+      "url": "https://doi.org/10.1109/ACCESS.2024.3417348"
+    },
+    {
+      "category": "International",
+      "releaseDate": "2024",
+      "name": "A Robust eXplainable Feature Selection Method Based on Order Statistics",
+      "publisher": "ICIC Express Letters, 18(3), 255-262",
+      "authors": "Kim, D., Lee, S., Sim, S., & Bae, H.†",
+      "summary": "",
+      "url": "https://doi.org/10.24507/icicel.18.03.255"
+    },
+    {
+      "category": "International",
+      "releaseDate": "2023",
+      "name": "Solving the Inter-Terminal Truck Routing Problem for Delay Minimization Using Simulated Annealing with Normalized Exploration Rate",
+      "publisher": "Journal of Marine Science and Engineering, 11(11), 2103",
+      "authors": "Ramadhan, M. H., Kamal, I. M., Kim, D., & Bae, H.†",
+      "summary": "",
+      "url": "https://www.mdpi.com/2077-1312/11/11/2103"
+    },
+    {
+      "category": "International",
+      "releaseDate": "2023-09-26",
+      "name": "Correlation recurrent units: A novel neural architecture for improving the predictive performance of time-series data",
+      "publisher": "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 45(12), 14266-14283",
+      "authors": "Sim, S.*, Kim, D.*, & Bae, H.",
+      "summary": "Proposed a new neural architecture (CRU) that performs time-series decomposition within a neural cell and learns correlations between decomposition components. JCR Q1, Top 0.85%.",
+      "url": "https://ieeexplore.ieee.org/document/10264112"
+    },
+    {
+      "category": "International",
+      "releaseDate": "2023",
+      "name": "Ensemble Method for Feature Selection in Time-Series Prediction Based on Image Similarity",
+      "publisher": "ICIC Express Letters Part B: Applications, 14(7), 709-717",
+      "authors": "Lee, H., Kim, D., Lee, S., Park, H., Bae, H., & Choi, G.",
+      "summary": "",
+      "url": "https://cir.nii.ac.jp/crid/1390577740948088192"
+    },
+    {
+      "category": "International",
+      "releaseDate": "2022",
+      "name": "Colored Petri Nets simulation on the cloud with python: A framework overview",
+      "publisher": "ICIC Express Letters, Part B: Applications, 13(7), 725-733",
+      "authors": "Utama, N. I., Kamal, I. M., Iman, A. N., Kim, D., Bae, H.†, & Hong, C.",
+      "summary": "",
+      "url": "https://doi.org/10.24507/icicelb.13.07.725"
+    },
+    {
+      "category": "International",
+      "releaseDate": "2021",
+      "name": "Container volume prediction using time-series decomposition with a long short-term memory model",
+      "publisher": "Applied Sciences, 11(19), 8995",
+      "authors": "Lee, E., Kim, D., & Bae, H.†",
+      "summary": "",
+      "url": "https://www.mdpi.com/2076-3417/11/19/8995"
+    },
+    {
+      "category": "International",
+      "releaseDate": "2021",
+      "name": "Residual life prediction for induction furnace by sequential encoder with s-convolutional LSTM",
+      "publisher": "Processes, 9(7), 1121",
+      "authors": "Choi, Y., Kwun, H., Kim, D., Lee, E., & Bae, H.†",
+      "summary": "",
+      "url": "https://www.mdpi.com/2227-9717/9/7/1121"
+    },
+    {
+      "category": "International",
+      "releaseDate": "2021",
+      "name": "Prediction of the quay crane’s handling time with external handling factors",
+      "publisher": "ICIC express letters. Part B, Applications: an international journal of research and surveys, 12(4), 351-358",
+      "authors": "Lee, E., Park, K., Kim, D., Bae, H., & Hong, C.",
+      "summary": "",
+      "url": "https://www.researchgate.net/profile/Kikun-Park/publication/359440521_Prediction_of_the_quay_crane's_handling_time_with_external_handling_factors/links/663c5f7035243041538296d2/Prediction-of-the-quay-cranes-handling-time-with-external-handling-factors.pdf"
+    },
+    {
+      "category": "International",
+      "releaseDate": "2019",
+      "name": "Forecasting High-Dimensional Multivariate Regression of Baltic Dry Index (BDI) using Deep Neural Networks (DNN)",
+      "publisher": "ICIC Express Letters, 13(5), 427-434",
+      "authors": "Kamal, I. M., Bae, H., Sim, S., Kim, H., Kim, D., Choi, Y., & Yun, H.",
+      "summary": "",
+      "url": "https://www.researchgate.net/profile/Imam-Kamal/publication/332715094_Forecasting_High-dimensional_Multivariate_Regression_of_Baltic_Dry_Index_BDI_Using_Deep_Neural_Networks_DNN/links/5cc9274e92851c8d22105d86/Forecasting-High-dimensional-Multivariate-Regression-of-Baltic-Dry-Index-BDI-Using-Deep-Neural-Networks-DNN.pdf"
+    },
+    {
+      "category": "Domestic",
+      "releaseDate": "2025",
+      "name": "A Forecasting Framework of Ship Fuel Consumption using Temporal Patterns in Sensor Data",
+      "publisher": "Journal of the Korean Institute of Industrial Engineers, 51(5), 425-438",
+      "authors": "Lee, H., Kim, D., Choo, J., Jo, S., & Bae, H.†",
+      "summary": "",
+      "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003254703"
+    },
+    {
+      "category": "Domestic",
+      "releaseDate": "2025",
+      "name": "Welding Defect Classification Based on Threshold Optimization: A Solution to Class Imbalance Challenges",
+      "publisher": "Journal of the Korean Institute of Industrial Engineers, 51(6), 515-526",
+      "authors": "Han, M. G., Kim, D., & Bae, H.†",
+      "summary": "",
+      "url": "https://jkiie.org/_PR/view/?aidx=48137&bidx=4331"
+    },
+    {
+      "category": "Domestic",
+      "releaseDate": "2024",
+      "name": "A Study on Text-Based Weight Extraction for Enhanced SCFI Index Prediction",
+      "publisher": "The Korean Journal of BigData, 9(2), 123-134",
+      "authors": "Kim, M., Heo, J., Kim, D., & Bae, H.†",
+      "summary": "",
+      "url": "https://kiss.kstudy.com/Detail/Ar?key=4149119"
+    },
+    {
+      "category": "Domestic",
+      "releaseDate": "2024",
+      "name": "Estimation Research for First Prediction Time in Condition-Based Maintenance",
+      "publisher": "The Journal of Society for e-Business Studies, 29(1), 93-114",
+      "authors": "Park, M., Park, H., Kim, M., Kim, D., Park, Y., & Bae, H.†",
+      "summary": "",
+      "url": "https://doi.org/10.7838/jsebs.2024.29.1.093"
+    },
+    {
+      "category": "Domestic",
+      "releaseDate": "2024",
+      "name": "A Study on the Derivation of Sea Grid and Severity Indicators Based on Maritime Accident Data",
+      "publisher": "The Journal of Society for e-Business Studies, 29(1), 57-72",
+      "authors": "Kim, D., Lee, S., Jo, S., Park, S., & Bae, H.†",
+      "summary": "",
+      "url": "https://www.dbpia.co.kr/Journal/articleDetail?nodeId=NODE11723845"
+    },
+    {
+      "category": "Domestic",
+      "releaseDate": "2023",
+      "name": "LCL Cargo Loading Algorithm Considering Cargo Characteristics and Load Space",
+      "publisher": "Journal of Intelligence and Information Systems, 29(4), 375-393",
+      "authors": "Park, D., Jo, S., Park, D., Lee, Y., Kim, D., & Bae, H.†",
+      "summary": "",
+      "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003031986"
+    },
+    {
+      "category": "Domestic",
+      "releaseDate": "2023",
+      "name": "A Study on Container Freight Forecasting Model Using eXplainable Artificial Intelligence",
+      "publisher": "The Asian Journal of Shipping and Logistics, 39(2), 197-215",
+      "authors": "Kim, D., Lee, S., & Bae, H.†",
+      "summary": "",
+      "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11579750"
+    },
+    {
+      "category": "Domestic",
+      "releaseDate": "2022",
+      "name": "An Efficient Mixed-Integer Programming Model for Berth Allocation in Bulk Ports",
+      "publisher": "Journal of the Korea Industrial Information Systems Research, 27(6), 105-114",
+      "authors": "Yu, T., Lee, Y., Park, H., Kim, D., & Bae, H.*",
+      "summary": "",
+      "url": "https://kiss.kstudy.com/DetailOa/Ar?key=53901363"
+    },
+    {
+      "category": "Domestic",
+      "releaseDate": "2022",
+      "name": "Outlier detection and labeling of ship main engine using LSTM-AutoEncoder",
+      "publisher": "The Korea Journal of Bigdata, 7(1), 125-137",
+      "authors": "Kim, D., Han, Y., Kim, H., Kang, S. P., Kim, K. H., & Bae, H.†",
+      "summary": "",
+      "url": "https://doi.org/10.36498/kbigdt.2022.7.1.125"
+    },
+    {
+      "category": "Domestic",
+      "releaseDate": "2020",
+      "name": "A Direction of Politic Support for Infectious Disease in Busan Using Time-series Clustering: Focusing on COVID-19 Cases",
+      "publisher": "The Korea Journal of Bigdata, 5(1), 125-138",
+      "authors": "Kwun, H., Kim, D., Park, C., Lee, L., Cho, G., & Bae, H.†",
+      "summary": "",
+      "url": "https://doi.org/10.36498/kbigdt.2020.5.1.125"
+    },
+    {
+      "category": "Domestic",
+      "releaseDate": "2020",
+      "name": "Budget Allocation for Emergency Support Funding System During Global Pandemic",
+      "publisher": "The Korea Journal of Bigdata, 5(2), 97-110",
+      "authors": "Park, K., Kim, D., Kim, S., Choi, J., & Bae, H.†",
+      "summary": "",
+      "url": "https://doi.org/10.36498/kbigdt.2020.5.2.97"
+    },
+    {
+      "category": "Domestic",
+      "releaseDate": "2019",
+      "name": "Prediction of dry bulk freight index using deep learning",
+      "publisher": "Journal of Korean Institute of Industrial Engineers, 45(2), 111-116",
+      "authors": "Kim, D., Kim, H., Sim, S., Choi, Y., Bae, H.†, & Yun, H.",
+      "summary": "",
+      "url": "https://doi.org/10.7232/JKIIE.2019.45.2.111"
     }
   ],
   "conferences": [
     {
-      "releaseDate": "2025-08",
-      "name": "Multi-task Trained Graph Neural Network for Business Process Anomaly Detection with a Limited Number of Labeled Anomalies",
-      "publisher": "International Conference on Business Process Management",
-      "authors": "Lee, Y., Kim, D., Kim, D., & Bae, H.",
-      "summary": "pp. 361-378. Springer Nature Switzerland.",
-      "url": "https://link.springer.com/chapter/10.1007/978-3-032-02867-9_22"
-    },
-    {
-      "releaseDate": "2025-07-21",
-      "name": "Smart Ports for a Green Future: Integrating Spatiotemporal AI",
-      "publisher": "INFORMS International Meeting",
-      "authors": "Kim, D., Park, K., Kim, M., Kwon, J., & Bae, H.",
+      "category": "International",
+      "releaseDate": "2026-11",
+      "name": "Personalized AC Schedule Recommendation Using JEPA-Based Trace Clustering",
+      "publisher": "2026 INFORMS Annual Meeting",
+      "authors": "Hong, J., Kim, D., Park, J., Park, T., Sim, S., & Bae, H.",
       "summary": "",
       "url": ""
     },
     {
+      "category": "International",
+      "releaseDate": "2026-08",
+      "name": "LLM-Based Maritime Risk Scenario Generation for Intelligent Vessel Traffic Services",
+      "publisher": "2026 IEEE 22nd International Conference on Automation Science and Engineering (CASE)",
+      "authors": "Park, T., Jo, S., Hong, S., Kim, D., & Bae, H.",
+      "summary": "pp. 226-231. IEEE.",
+      "url": "https://ieeexplore.ieee.org/document/11704279"
+    },
+    {
+      "category": "International",
+      "releaseDate": "2026-08",
+      "name": "Diffusion-Based Accident Data Augmentation for Ship Collision Identification Using Relative Maritime Traffic Map",
+      "publisher": "2026 IEEE 22nd International Conference on Automation Science and Engineering (CASE)",
+      "authors": "Kim, S., Kim, D., & Bae, H.",
+      "summary": "pp. 244-249. IEEE.",
+      "url": "https://ieeexplore.ieee.org/document/11704398"
+    },
+    {
+      "category": "International",
+      "releaseDate": "2026-07-09",
+      "name": "AI Ethics and Regulatory Readiness in Smart Logistics: A Comparative Study of South Korea's AI Basic Act and Germany's European Union AI Act Context",
+      "publisher": "14th International Conference on Logistics and Maritime Systems (LOGMS 2026)",
+      "authors": "Kim, D., Kriebitz, A., Sim, S., & Shin, K.",
+      "summary": "",
+      "url": "https://eventum.upf.edu/getFiles/hash/NkBDMhNWZ4UGMhNTMjdTY4MmM0kTZ1kTMMDO5AjZkJj%3AeUxzR2VoSlNaeFI0RmFqbDhGcEZ3L25CTVFYNkU1cC8zNjZuZEo1aHJTMzYzd1ZHaEVWREgrMkIzWkV6dGNaQ3RObVBOSlFmYmZLTkpOQzJRKzN5NmxyVWRiWUdYWlFJRVNNNkxGZlJlb2JtbjZZc0lVUldzbmN1Q1g0Rkw5QWdwbHc0ajArcGtDMnpzNXIzSEdyWWp5Tm1iUTFlbDVIMUhoVzdmSldwRkZYcnBCN2s2akN2RU5RNmhSa29iL2tva0w5dWc4YjhxUUl1OUdIek9RNW5wdz09#page=7"
+    },
+    {
+      "category": "International",
+      "releaseDate": "2025",
+      "name": "JustDense: Just Using Dense Instead of Sequence Mixer for Time Series Analysis",
+      "publisher": "2025 IEEE International Conference on Big Data (BigData)",
+      "authors": "Park, T., Lee, Y., Park, D., Kim, D., & Bae, H.",
+      "summary": "pp. 1172-1184. IEEE.",
+      "url": "https://doi.org/10.1109/BigData66926.2025.11401854"
+    },
+    {
+      "category": "International",
+      "releaseDate": "2025",
+      "name": "Generative AI-Driven Stochastic Maritime Route Optimization for Fuel Efficiency under Environment Uncertainty",
+      "publisher": "2025 INFORMS Annual Meeting",
+      "authors": "Lee, H., Kim, D., Lee, Y., & Bae, H.",
+      "summary": "",
+      "url": "https://pnubaelab.github.io/publications/#stochastic%20maritime%20route%20optimization"
+    },
+    {
+      "category": "International",
+      "releaseDate": "2025",
+      "name": "Synthetic-Empirical Log Fusion for Deep Learning Prediction of Outpatient Queue Dynamics",
+      "publisher": "2025 INFORMS Annual Meeting",
+      "authors": "Park, D., Kim, D., & Bae, H.",
+      "summary": "",
+      "url": "https://pnubaelab.github.io/publications/#outpatient%20queue%20dynamics"
+    },
+    {
+      "category": "International",
+      "releaseDate": "2025-08",
+      "name": "Multi-task Trained Graph Neural Network for Business Process Anomaly Detection with a Limited Number of Labeled Anomalies",
+      "publisher": "International Conference on Business Process Management",
+      "authors": "Lee, Y., Kim, D., Kim, D., & Bae, H.",
+      "summary": "pp. 361-378.",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-032-02867-9_22"
+    },
+    {
+      "category": "International",
+      "releaseDate": "2025",
+      "name": "ALMA: Adaptive Lag Moment Alignment for Domain-Adaptive Time Series Forecasting of Ship Fuel Consumption",
+      "publisher": "13th International Conference on Logistics and Maritime Systems (LOGMS 2025)",
+      "authors": "Choo, J., Kim, D., Lee, H., Kim, M., & Bae, H.",
+      "summary": "",
+      "url": "https://logms.github.io/doc/logms2025program.pdf#page=15"
+    },
+    {
+      "category": "International",
+      "releaseDate": "2025-07-21",
+      "name": "Smart Ports for a Green Future: Integrating Spatiotemporal AI",
+      "publisher": "2025 INFORMS International Meeting",
+      "authors": "Kim, D., Kim, M., Kwon, J., Park, K., & Bae, H.",
+      "summary": "",
+      "url": "https://info.informs.org/hubfs/Program_Archives/International/2025%20International.pdf#page=205"
+    },
+    {
+      "category": "International",
       "releaseDate": "2024-10",
       "name": "Neural Bezier Interpolation with Manifold Learning for Reliable Vessel Trajectory Prediction",
       "publisher": "2024 IEEE 6th International Conference on Cognitive Machine Intelligence (CogMI)",
@@ -386,38 +730,61 @@
       "url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10835654"
     },
     {
+      "category": "International",
+      "releaseDate": "2024-08-27",
+      "name": "A Semi-supervised Learning Imputation Model for Automatic Identification System Data",
+      "publisher": "12th International Conference on Logistics and Maritime Systems (LOGMS 2024)",
+      "authors": "Heo, J., Kim, D., Park, S., Sim, S., & Bae, H.",
+      "summary": "",
+      "url": "https://logms.github.io/doc/2024Program.pdf#page=96"
+    },
+    {
+      "category": "International",
+      "releaseDate": "2024-08-27",
+      "name": "Spatial-Temporal Analysis of Ship Collision Risk",
+      "publisher": "12th International Conference on Logistics and Maritime Systems (LOGMS 2024)",
+      "authors": "Jo, S., Kim, D., Park, S., Sim, S., & Bae, H.",
+      "summary": "",
+      "url": "https://logms.github.io/doc/2024Program.pdf#page=101"
+    },
+    {
+      "category": "International",
       "releaseDate": "2023-12",
       "name": "A novel training mechanism for health indicator construction and remaining useful lifetime (RUL) prediction",
       "publisher": "2023 IEEE International Conference on Big Data (BigData)",
       "authors": "Park, H., Kim, D., Kim, M., Park, M., Bae, H., & Park, Y.",
       "summary": "pp. 809-818. IEEE.",
-      "url": ""
+      "url": "https://ieeexplore.ieee.org/document/10386786"
     },
     {
+      "category": "International",
       "releaseDate": "2023",
       "name": "Data-driven degradation trend construction method for RUL prediction",
       "publisher": "International Conference on Convergence Content (ICCC) 2023",
       "authors": "Kim, M., Park, H., Park, M., Kwon, J., Kim, D., Bae, H., & Park, Y.",
       "summary": "pp. 43-44.",
-      "url": ""
+      "url": "https://pnubaelab.github.io/publications/#data-driven%20degradation%20trend"
     },
     {
+      "category": "International",
       "releaseDate": "2023-11",
       "name": "Improving Time-Series Classification Accuracy Based on Temporal Feature Representation Learning Using CRU-LSTM Autoencoder",
       "publisher": "2023 IEEE 5th International Conference on Cognitive Machine Intelligence (CogMI)",
       "authors": "Kim, D., Sim, S., Yoon, B., Liu, L., & Bae, H.",
       "summary": "pp. 175-183. IEEE.",
-      "url": ""
+      "url": "https://ieeexplore.ieee.org/document/10431541"
     },
     {
+      "category": "International",
       "releaseDate": "2023-09-06",
       "name": "A Multi-Objective Reinforcement Learning for Berth Allocation Problem in Tidal Bulk Terminals",
-      "publisher": "The 11th International Conference on Logistics and Maritime Systems (LOGMS 2023)",
+      "publisher": "11th International Conference on Logistics and Maritime Systems (LOGMS 2023)",
       "authors": "Kim, D., Park, K., Yu, T., & Bae, H.",
       "summary": "",
-      "url": ""
+      "url": "https://logms.github.io/doc/2023Program.pdf#page=10"
     },
     {
+      "category": "International",
       "releaseDate": "2023-08-31",
       "name": "A Robust eXplainable Feature Selection Method Based on Order Statistics",
       "publisher": "The 17th International Conference on Innovative Computing, Information and Control (ICICIC 2023)",
@@ -426,28 +793,166 @@
       "url": ""
     },
     {
+      "category": "International",
       "releaseDate": "2023-02",
       "name": "Temporal Attention Gate Network With Temporal Decomposition for Improved Prediction Accuracy of Univariate Time-Series Data",
       "publisher": "2023 International Conference on Artificial Intelligence in Information and Communication (ICAIIC)",
       "authors": "Sim, S., Kim, D., & Jeong, S. C.",
       "summary": "pp. 122-127. IEEE.",
-      "url": ""
+      "url": "https://doi.org/10.1109/ICAIIC57133.2023.10067135"
     },
     {
+      "category": "International",
       "releaseDate": "2022-12",
       "name": "TDTA: A New Hybrid Framework for Long-term Forecasting of Container Volume",
       "publisher": "2022 IEEE International Conference on Big Data (Big Data)",
       "authors": "Kim, D., & Bae, H.",
       "summary": "pp. 6718-6720. IEEE.",
-      "url": ""
+      "url": "https://ieeexplore.ieee.org/abstract/document/10020492/"
     },
     {
+      "category": "International",
       "releaseDate": "2020-02",
       "name": "Method of predictive maintenance for induction furnace based on neural network",
       "publisher": "2020 IEEE International Conference on Big Data and Smart Computing (BigComp)",
       "authors": "Choi, Y., Kwun, H., Kim, D., Lee, E., & Bae, H.",
       "summary": "pp. 609-612. IEEE.",
+      "url": "https://doi.org/10.1109/BigComp48618.2020.00021"
+    },
+    {
+      "category": "Domestic",
+      "releaseDate": "2025",
+      "name": "Improving AGV Operational Efficiency through a Workload-Based Dynamic Charging Optimization Strategy",
+      "publisher": "Proceedings of the KIIE Fall Conference",
+      "authors": "Kim, T., Seo, J., Kim, D., Lee, H., & Bae, H.",
+      "summary": "pp. 1845-1856.",
+      "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12484293"
+    },
+    {
+      "category": "Domestic",
+      "releaseDate": "2025",
+      "name": "Identification of Ship Collision Near-Miss Incidents and Risk Prediction Based on Maritime Traffic Density",
+      "publisher": "Proceedings of the KIIE Fall Conference",
+      "authors": "Kim, S., Kim, D., & Bae, H.",
+      "summary": "pp. 1819-1830.",
+      "url": "https://www.dbpia.co.kr/Journal/articleDetail?nodeId=NODE12484291"
+    },
+    {
+      "category": "Domestic",
+      "releaseDate": "2024",
+      "name": "A Framework for Predicting Ship Fuel Consumption Using Spatiotemporal Information",
+      "publisher": "Proceedings of the KIIE Fall Conference",
+      "authors": "Lee, H., Choo, J., Jo, S., Lee, Y., Kim, D., Bae, H., & Kang, S.",
+      "summary": "pp. 1314-1324.",
+      "url": "https://pnubaelab.github.io/publications/#%EC%8B%9C%EA%B3%B5%EA%B0%84%EC%A0%95%EB%B3%B4%EB%A5%BC%20%ED%99%9C%EC%9A%A9%ED%95%9C%20%EC%84%A0%EB%B0%95%20%EC%97%B0%EB%A3%8C"
+    },
+    {
+      "category": "Domestic",
+      "releaseDate": "2024",
+      "name": "Development of a Bidirectional Deep Learning-Based Imputation Model for Improving AIS Data Quality",
+      "publisher": "Proceedings of the KIIE Spring Joint Conference",
+      "authors": "Heo, J., Lee, G., Jo, S., Kim, D., Park, S., Sim, S., & Bae, H.",
+      "summary": "pp. 3581-3590.",
+      "url": "https://pnubaelab.github.io/publications/#%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%9D%98%20%ED%92%88%EC%A7%88%20%ED%96%A5%EC%83%81%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EC%96%91%EB%B0%A9%ED%96%A5"
+    },
+    {
+      "category": "Domestic",
+      "releaseDate": "2024",
+      "name": "Derivation and Analysis of Causes by Maritime Accident Type Using SHAP",
+      "publisher": "Proceedings of the KIIE Spring Joint Conference",
+      "authors": "Jo, S., Lee, Y., Park, D., Kim, D., & Bae, H.",
+      "summary": "pp. 3043-3053.",
+      "url": "https://pnubaelab.github.io/publications/#%ED%95%B4%EC%96%91%20%EC%82%AC%EA%B3%A0%20%EC%9C%A0%ED%98%95%EB%B3%84%20%EC%9B%90%EC%9D%B8%20%EB%8F%84%EC%B6%9C"
+    },
+    {
+      "category": "Domestic",
+      "releaseDate": "2024",
+      "name": "A Spatiotemporal Analysis Framework for Ship-to-Ship Collision Risk Using Grad-CAM",
+      "publisher": "Proceedings of the KIIE Spring Joint Conference",
+      "authors": "Jo, S., Lee, G., Heo, J., Kim, D., Park, S., Sim, S., & Bae, H.",
+      "summary": "pp. 3572-3580.",
+      "url": "https://pnubaelab.github.io/publications/#%EC%84%A0%EB%B0%95%20%EA%B0%84%20%EC%B6%A9%EB%8F%8C%EC%9C%84%ED%97%98%EC%97%90%20%EB%8C%80%ED%95%9C%20%EC%8B%9C%EA%B3%B5%EA%B0%84%EC%A0%81"
+    },
+    {
+      "category": "Domestic",
+      "releaseDate": "2023",
+      "name": "Development of a Neural Network-Based Condition Diagnosis Model for Condition-Based Maintenance of Weapon Systems",
+      "publisher": "Proceedings of the Korean Reliability Society Conference",
+      "authors": "Park, M., Park, H., Kim, M., Kwon, J., Kim, D., Bae, H., & Park, Y.",
+      "summary": "p. 60.",
+      "url": "https://pnubaelab.github.io/publications/#%EC%9D%B8%EA%B3%B5%EC%8B%A0%EA%B2%BD%EB%A7%9D%20%EA%B8%B0%EB%B0%98%20%EC%83%81%ED%83%9C%EC%A7%84%EB%8B%A8%EB%AA%A8%EB%8D%B8"
+    },
+    {
+      "category": "Domestic",
+      "releaseDate": "2023",
+      "name": "CoRepNet for Learning Interrelationships among Independent Variables",
+      "publisher": "Proceedings of the KIIE Spring Joint Conference",
+      "authors": "Sim, S., Kim, D., & Bae, H.",
+      "summary": "pp. 2115-2127.",
+      "url": "https://pnubaelab.github.io/publications/#corepnet"
+    },
+    {
+      "category": "Domestic",
+      "releaseDate": "2023",
+      "name": "Development of a Text Data-Based NF-LF Methodology for Reflecting External Shock Levels",
+      "publisher": "Proceedings of the KIIE Spring Joint Conference",
+      "authors": "Heo, J., Kim, M., Kim, D., Park, D., & Bae, H.",
+      "summary": "pp. 4213-4223.",
       "url": ""
+    },
+    {
+      "category": "Domestic",
+      "releaseDate": "2022",
+      "name": "A Study on Footwear Production Planning Optimization Using Reinforcement Learning",
+      "publisher": "Proceedings of the Korea Intelligent Information Systems Society Conference",
+      "authors": "Woo, C., Kim, D., & Bae, H.",
+      "summary": "pp. 33-34.",
+      "url": "https://pnubaelab.github.io/publications/#%EC%8B%A0%EB%B0%9C%20%EC%83%9D%EC%82%B0%EA%B3%84%ED%9A%8D%20%EC%B5%9C%EC%A0%81%ED%99%94"
+    },
+    {
+      "category": "Domestic",
+      "releaseDate": "2022",
+      "name": "A Study on Predictive Factors of the Container Freight Index: A Comparison before and after COVID-19",
+      "publisher": "Proceedings of the Korean Operations Research and Management Science Society Conference",
+      "authors": "Lee, S., Kim, D., Park, H., Lee, H., Lee, G., & Bae, H.",
+      "summary": "pp. 2145-2155.",
+      "url": "https://pnubaelab.github.io/publications/#%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88%20%EC%9A%B4%EC%9E%84%20%EC%A7%80%EC%88%98%20%EC%98%88%EC%B8%A1%20%EC%9A%94%EC%9D%B8%20%EC%97%B0%EA%B5%AC"
+    },
+    {
+      "category": "Domestic",
+      "releaseDate": "2022",
+      "name": "Correlation Recurrent Units for Improving Prediction Accuracy of Time-Series Data",
+      "publisher": "Proceedings of the Korean Operations Research and Management Science Society Conference",
+      "authors": "Sim, S., Kim, D., & Bae, H.",
+      "summary": "pp. 951-960.",
+      "url": "https://pnubaelab.github.io/publications/#%EC%98%88%EC%B8%A1%20%EC%A0%95%ED%99%95%EB%8F%84%20%ED%96%A5%EC%83%81%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EC%83%81%EA%B4%80%EC%88%9C%ED%99%98%EC%9C%A0%EB%8B%9B"
+    },
+    {
+      "category": "Domestic",
+      "releaseDate": "2021",
+      "name": "Distilling the Knowledge of Deep Residual Networks to Obtain a Lightweight Human Activity Recognition Model",
+      "publisher": "Proceedings of the KIIE Spring Joint Conference",
+      "authors": "Ramadhan, M. H., Iman, A. N., Kim, D., & Bae, H.",
+      "summary": "pp. 5699-5716.",
+      "url": "https://pnubaelab.github.io/publications/#distilling%20the%20knowledge%20of%20deep%20residual%20networks"
+    },
+    {
+      "category": "Domestic",
+      "releaseDate": "2021",
+      "name": "Mid-to Long-Term Tramp Freight Rate Forecasting Using a 2-Stage Attention LSTM Methodology",
+      "publisher": "Proceedings of the KIIE Spring Joint Conference",
+      "authors": "Kim, D., Kang, H., Choi, Y., & Bae, H.",
+      "summary": "pp. 5965-5973.",
+      "url": "https://pnubaelab.github.io/publications/#%EC%A4%91%EC%9E%A5%EA%B8%B0%20%EB%B6%80%EC%A0%95%EA%B8%B0%EC%84%A0%20%EC%9A%B4%EC%9E%84%20%EC%98%88%EC%B8%A1"
+    },
+    {
+      "category": "Domestic",
+      "releaseDate": "2018",
+      "name": "Forecasting the BDI (Bulk Dry Index) Using LSTM",
+      "publisher": "Proceedings of the KIIE Spring Joint Conference",
+      "authors": "Kim, D., Kim, H., Sim, S., Choi, Y., Bae, H., & Yoon, H.",
+      "summary": "pp. 2195-2202.",
+      "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07420897"
     }
   ],
   "patents": [
@@ -478,7 +983,7 @@
         },
         {
           "country": "US",
-          "number": "18/086.646",
+          "number": "18/086,646",
           "date": "2022-12-22"
         },
         {
@@ -693,6 +1198,79 @@
   ],
   "projects": [
     {
+      "name": "SMR² Platform National Research Laboratory",
+      "entity": "National Research Laboratory 2.0 (NRL 2.0) Program, Ministry of Science and ICT / National Research Foundation of Korea (NRF)",
+      "roles": [],
+      "startDate": "2026-07",
+      "endDate": "2035-12",
+      "highlights": []
+    },
+    {
+      "name": "Establishment of a Multimodal AI Platform Infrastructure for Healthcare Products",
+      "entity": "Bio Industry Infrastructure Building Program, Ministry of Trade, Industry and Energy (MOTIE)",
+      "roles": [],
+      "startDate": "2026-07",
+      "highlights": []
+    },
+    {
+      "name": "LG Electronics Global University Technology Center Industry-Academic Research Project (2nd year)",
+      "entity": "LG Electronics Inc.",
+      "roles": [],
+      "startDate": "2026-05",
+      "endDate": "2027-04",
+      "highlights": []
+    },
+    {
+      "name": "LG Kitchen Solutions–Changwon National University KAMP Training Program (Kitchen Solutions and Built-in Cooking Solutions)",
+      "entity": "LG Electronics / Changwon National University",
+      "roles": [],
+      "startDate": "2026-05",
+      "endDate": "2026-06",
+      "highlights": []
+    },
+    {
+      "name": "Development of AI-based Automatic Metadata Generation Technology for Digital Twin Objects",
+      "entity": "IITP",
+      "roles": [
+        "Researcher"
+      ],
+      "startDate": "2026-04",
+      "endDate": "2028-12",
+      "highlights": []
+    },
+    {
+      "name": "Development of an Intelligent Integrated Purging–Scrubber Predictive Control System for Securing Bunkering Safety of Ammonia-Fueled Ships",
+      "entity": "",
+      "roles": [],
+      "startDate": "2026-04",
+      "endDate": "2026-12",
+      "highlights": []
+    },
+    {
+      "name": "Changwon National University G-LAMP Project Group (3rd year)",
+      "entity": "Changwon National University",
+      "roles": [],
+      "startDate": "2026-03",
+      "endDate": "2027-02",
+      "highlights": []
+    },
+    {
+      "name": "Advanced Industry Talent Development Bootcamp Program (Artificial Intelligence)",
+      "entity": "Changwon National University",
+      "roles": [],
+      "startDate": "2026-03",
+      "endDate": "2031-02",
+      "highlights": []
+    },
+    {
+      "name": "SW-Centered University Project",
+      "entity": "Changwon National University",
+      "roles": [],
+      "startDate": "2026-01",
+      "endDate": "2026-12",
+      "highlights": []
+    },
+    {
       "name": "Development of Personalized Smart Driving Logic Based on Customer Usage Patterns Using Process Mining",
       "entity": "LG Electronics Inc.",
       "roles": [
@@ -700,6 +1278,22 @@
       ],
       "startDate": "2025-12",
       "endDate": "2026-11",
+      "highlights": []
+    },
+    {
+      "name": "Outlier Detection and Workforce Allocation Simulator Development",
+      "entity": "Samsung Heavy Industries",
+      "roles": [],
+      "startDate": "2025-10",
+      "endDate": "2025-12",
+      "highlights": []
+    },
+    {
+      "name": "BK21 DNA2+ AI Convergence Education and Research Group",
+      "entity": "National Research Foundation of Korea (NRF)",
+      "roles": [],
+      "startDate": "2025-09",
+      "endDate": "2027-02",
       "highlights": []
     },
     {
