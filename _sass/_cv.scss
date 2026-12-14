@@ -213,8 +213,8 @@ ul.timeline li {
 }
 
 span.badge-toc {
-  color: #111111;
-  background: linear-gradient(transparent 20%, #d4eeff 20%);
+  color: var(--global-badge-text-color);
+  background: linear-gradient(transparent 20%, var(--global-badge-bg-color) 20%);
   background-color: transparent;
   border-radius: 0;
   padding: 0.125rem 0.5rem 0.125rem 0.5rem;

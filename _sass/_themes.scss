@@ -29,6 +29,10 @@
   --global-back-to-top-text-color: #{$white-color};
   --global-newsletter-bg-color: #{$white-color};
   --global-newsletter-text-color: #{$black-color};
+  --global-badge-bg-color: #{$badge-bg-color-light};
+  --global-badge-text-color: var(--global-text-color);
+  --global-search-highlight-bg-color: #{$search-highlight-bg-color};
+  --global-search-highlight-text-color: #{$black-color};
 
   --global-tip-block: #42b983;
   --global-tip-block-bg: #e2f5ec;
@@ -80,7 +84,7 @@ html[data-theme="dark"] {
   color-scheme: dark;
   --global-bg-color: #{$grey-color-dark};
   --global-code-bg-color: #{$code-bg-color-dark};
-  --global-text-color: #{$grey-color-light};
+  --global-text-color: #{$white-color};
   --global-text-color-light: #{$grey-color};
   --global-theme-color: #{$cyan-color};
   --global-hover-color: #{$cyan-color};
@@ -100,6 +104,10 @@ html[data-theme="dark"] {
   --global-back-to-top-text-color: #{$black-color};
   --global-newsletter-bg-color: #{$grey-color-light};
   --global-newsletter-text-color: #{$grey-color-dark};
+  --global-badge-bg-color: #{$badge-bg-color-dark};
+  --global-badge-text-color: var(--global-text-color);
+  --global-search-highlight-bg-color: #{$search-highlight-bg-color};
+  --global-search-highlight-text-color: #{$black-color};
 
   --global-tip-block: #42b983;
   --global-tip-block-bg: #215d42;

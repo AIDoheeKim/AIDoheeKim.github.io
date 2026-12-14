@@ -43,13 +43,13 @@ main {
   --dolab-soft-surface-color: #f7f9fc;
   --dolab-soft-border-color: #e8e8e8;
   --dolab-hiring-border-color: #e0e8f0;
-  --dolab-heading-shadow-color: #111111;
-  --dolab-highlight-blue: #d4eeff;
+  --dolab-heading-shadow-color: var(--global-text-color);
+  --dolab-highlight-blue: var(--global-badge-bg-color);
   --dolab-highlight-green: #bff7df;
   --dolab-highlight-orange: #ffe2a8;
   --dolab-highlight-pink: #ffd6e7;
-  --dolab-social-cv-bg: #111111;
-  --dolab-social-cv-text: #ffffff;
+  --dolab-social-cv-bg: var(--global-text-color);
+  --dolab-social-cv-text: var(--global-bg-color);
   --dolab-logo-filter: none;
   --dolab-partner-logo-filter: none;
 }
@@ -61,13 +61,9 @@ html[data-theme="dark"] {
   --dolab-soft-surface-color: #20242a;
   --dolab-soft-border-color: var(--global-divider-color);
   --dolab-hiring-border-color: var(--global-divider-color);
-  --dolab-heading-shadow-color: var(--global-text-color);
-  --dolab-highlight-blue: #123247;
   --dolab-highlight-green: #173d2c;
   --dolab-highlight-orange: #4a3215;
   --dolab-highlight-pink: #4a2134;
-  --dolab-social-cv-bg: #f0f0f0;
-  --dolab-social-cv-text: #111111;
   --dolab-logo-filter: invert(1) hue-rotate(180deg) saturate(1.15);
   --dolab-partner-logo-filter: brightness(0) invert(1);
 }

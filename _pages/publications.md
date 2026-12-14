@@ -20,12 +20,12 @@ nav_order: 2
 
 .publications .abbr abbr {
   display: inline-block !important;
-  background: #dff3ff !important;
-  background-color: #dff3ff !important;
+  background: var(--global-badge-bg-color) !important;
+  background-color: var(--global-badge-bg-color) !important;
   background-image: none !important;
   box-shadow: none !important;
   border: none !important;
-  color: var(--global-theme-color) !important;
+  color: var(--global-badge-text-color) !important;
   text-shadow: none !important;
   padding: 2px 8px !important;
   border-radius: 2px !important;
@@ -45,9 +45,9 @@ nav_order: 2
 .publications mark,
 .publications .search-highlight,
 .publications .search-match {
-  background: #fff3a3 !important;
-  color: var(--global-theme-color) !important;
-  -webkit-text-fill-color: var(--global-theme-color) !important;
+  background: var(--global-search-highlight-bg-color) !important;
+  color: var(--global-search-highlight-text-color) !important;
+  -webkit-text-fill-color: var(--global-search-highlight-text-color) !important;
 }
 </style>
 

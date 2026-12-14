@@ -43,10 +43,10 @@ toc:
 .cv span.badge,
 .cv .card .list-group-item .badge {
   display: inline-block !important;
-  background: #dff3ff !important;
-  background-color: #dff3ff !important;
+  background: var(--global-badge-bg-color) !important;
+  background-color: var(--global-badge-bg-color) !important;
   background-image: none !important;
-  color: #111111 !important;
+  color: var(--global-badge-text-color) !important;
   text-shadow: none !important;
   box-shadow: none !important;
   border: none !important;

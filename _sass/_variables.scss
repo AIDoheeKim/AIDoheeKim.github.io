@@ -29,13 +29,16 @@ $grey-color-light: color.adjust($grey-color, $lightness: 40%);
 $grey-color-dark: #1c1c1d;
 $grey-900: #212529;
 
-$white-color: #ffffff !default;
-$black-color: #000000 !default;
+$white-color: #fafaf8 !default;
+$black-color: #1a242b !default;
 
 // Theme colors
 
 $code-bg-color-light: rgba($purple-color, 0.05);
 $code-bg-color-dark: #2c3237 !default;
+$badge-bg-color-light: #d4eeff !default;
+$badge-bg-color-dark: #123247 !default;
+$search-highlight-bg-color: #fff3a3 !default;
 
 // Font awesome location
 $fa-font-path: "../webfonts";
