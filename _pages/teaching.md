@@ -60,7 +60,7 @@ nav_order: 6
 </div>
 
 <div class="teaching-item">
-<div class="teaching-title">Data Structures and Algorithm (AIA1007)</div>
+<div class="teaching-title">Data Structures and Algorithms (AIA1007)</div>
 <div class="teaching-meta">Spring 2026 · Changwon National University · Undergraduate</div>
 <p class="teaching-role">Instructor – Lecturing, grading, practical sessions, and proctoring.</p>
 </div>

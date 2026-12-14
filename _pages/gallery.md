@@ -5,7 +5,38 @@ title: GALLERY
 description:
 nav: true
 nav_order: 8
+protect_photos: true
 galleries:
+  - slug: kdbc-2026
+    title: KDBC 2026
+    date: November 13–14, 2026
+    sortDate: "2026-11-13"
+    location: Yonsei University, Sinchon Campus
+    tag: Conference
+    desc: DOLab participated in KDBC 2026 at Yonsei University, presenting research in oral and poster sessions.
+    images:
+      - /assets/img/gallery/kdbc_2026_1.jpg
+      - /assets/img/gallery/kdbc_2026_2.jpg
+      - /assets/img/gallery/kdbc_2026_3.jpg
+      - /assets/img/gallery/kdbc_2026_4.jpg
+      - /assets/img/gallery/kdbc_2026_5.jpg
+      - /assets/img/gallery/kdbc_2026_6.jpg
+      - /assets/img/gallery/kdbc_2026_7.jpg
+      - /assets/img/gallery/kdbc_2026_8.jpg
+      - /assets/img/gallery/kdbc_2026_9.jpg
+      - /assets/img/gallery/kdbc_2026_10.jpg
+
+  - slug: hanwha-systems-visit-seminar-2026
+    title: Hanwha Systems Visit & Seminar
+    date: November 11, 2026
+    sortDate: "2026-11-11"
+    location: Hanwha Systems
+    tag: Lab Events
+    desc: DOLab visited Hanwha Systems for a company tour and attended a seminar lecture delivered by Prof. Dohee Kim.
+    images:
+      - /assets/img/gallery/hanwha_systems_2026_2.jpg
+      - /assets/img/gallery/hanwha_systems_2026_1.jpg
+
   - slug: dax-innovation-talk-concert-2026
     title: D.AX Innovation Talk Concert
     date: October 19, 2026
@@ -143,6 +174,35 @@ html[data-theme="dark"] {
   gap: 1.5rem;
 }
 
+.gallery-pagination:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
+
+.gallery-pagination a {
+  min-width: 2.5rem;
+  padding: 0.35rem 0.65rem;
+  text-align: center;
+  text-decoration: none;
+  color: var(--gallery-control-text);
+  background: var(--gallery-control-bg);
+  border: 1px solid var(--gallery-border);
+  border-radius: 6px;
+}
+
+.gallery-pagination a:hover,
+.gallery-pagination a[aria-current="page"] {
+  color: var(--gallery-accent);
+  border-color: var(--gallery-accent);
+}
+
+.gallery-pagination a[aria-current="page"] {
+  font-weight: 700;
+}
+
 .gallery-card {
   display: flex;
   flex-direction: column;
@@ -167,6 +227,7 @@ html[data-theme="dark"] {
 }
 
 .gallery-card:focus-visible,
+.gallery-pagination a:focus-visible,
 .gallery-thumb:focus-visible,
 .gallery-close:focus-visible,
 .gallery-arrow:focus-visible {
@@ -295,6 +356,7 @@ html[data-theme="dark"] {
 
 .gallery-arrow {
   position: absolute;
+  z-index: 1;
   top: 50%;
   transform: translateY(-50%);
   width: 38px;
@@ -394,8 +456,24 @@ html[data-theme="dark"] {
 }
 </style>
 
+{% assign sorted_galleries = page.galleries | sort: 'sortDate' | reverse %}
 <div class="gallery-wrap">
-  <div class="gallery-grid" id="galleryGrid"></div>
+  <div class="gallery-grid" id="galleryGrid">
+    {%- for g in sorted_galleries limit: 9 -%}
+    {%- assign first_img = g.images | first -%}
+    {%- assign card_loading = "lazy" -%}
+    {%- if forloop.index <= 3 -%}{%- assign card_loading = "eager" -%}{%- endif -%}
+    <button type="button" class="gallery-card" aria-haspopup="dialog" aria-controls="galleryModal">
+      {% include responsive_image.liquid path=first_img alt="" class="gallery-image" sizes="(max-width: 640px) calc(100vw - 30px), (max-width: 900px) calc((100vw - 54px) / 2), 284px" loading=card_loading %}
+      <span class="gallery-info">
+        <span class="gallery-name">{{ g.title | escape }}</span>
+        <span class="gallery-date">{{ g.date | escape }}</span> <span class="gallery-tag">{{ g.tag | escape }}</span>
+        <span class="gallery-desc">{{ g.desc | escape }}</span>
+      </span>
+    </button>
+    {%- endfor -%}
+  </div>
+  <nav class="gallery-pagination" id="galleryPagination" aria-label="Gallery pagination" hidden></nav>
 </div>
 
 <div class="gallery-modal" id="galleryModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDesc" aria-hidden="true">
@@ -433,8 +511,18 @@ const galleryImageWidths = {% if site.imagemagick.enabled %}{{ site.imagemagick.
 const galleryImageVersion = {{ site.imagemagick.output_formats.webp | slugify | jsonify }};
 
 const grid = document.getElementById("galleryGrid");
+const pagination = document.getElementById("galleryPagination");
 const modal = document.getElementById("galleryModal");
+const galleriesPerPage = 9;
+const pageCount = Math.ceil(galleries.length / galleriesPerPage);
+const galleryParams = new URLSearchParams(window.location.search);
+const requestedPage = Number(galleryParams.get("page"));
+const initialIndex = galleries.findIndex((g) => g.slug === galleryParams.get("gallery"));
 
+let currentPage = Number.isInteger(requestedPage) && requestedPage >= 1 && requestedPage <= pageCount ? requestedPage : 1;
+if (initialIndex >= 0) currentPage = Math.floor(initialIndex / galleriesPerPage) + 1;
+
+const pageStart = (currentPage - 1) * galleriesPerPage;
 let currentGallery = 0;
 let currentImage = 0;
 let galleryOpener = null;
@@ -446,6 +534,7 @@ function galleryImageUrl(path) {
 
 function createGalleryImage(path, alt, className, sizes, loading = "lazy") {
   const picture = document.createElement("picture");
+  picture.className = "protected-photo";
   const originalUrl = galleryImageUrl(path);
 
   if (galleryImageWidths.length && /\.(jpe?g|png|tiff|gif)$/i.test(path)) {
@@ -461,6 +550,7 @@ function createGalleryImage(path, alt, className, sizes, loading = "lazy") {
   img.className = className;
   img.alt = alt;
   img.loading = loading;
+  img.draggable = false;
   img.decoding = "async";
   img.addEventListener("error", () => {
     const source = picture.querySelector("source");
@@ -484,13 +574,13 @@ function galleryText(className, text) {
 function renderGrid() {
   grid.replaceChildren();
 
-  galleries.forEach((g, i) => {
+  galleries.slice(pageStart, pageStart + galleriesPerPage).forEach((g, i) => {
     const card = document.createElement("button");
     card.type = "button";
     card.className = "gallery-card";
     card.setAttribute("aria-haspopup", "dialog");
     card.setAttribute("aria-controls", "galleryModal");
-    card.addEventListener("click", () => openGallery(i, card));
+    card.addEventListener("click", () => openGallery(pageStart + i));
     card.appendChild(createGalleryImage(g.images[0], "", "gallery-image", "(max-width: 640px) calc(100vw - 30px), (max-width: 900px) calc((100vw - 54px) / 2), 284px"));
 
     const info = document.createElement("span");
@@ -508,14 +598,39 @@ function renderGrid() {
   });
 }
 
-function openGallery(i, opener = grid.children[i]) {
+function galleryPageUrl(page) {
+  const url = new URL(window.location);
+  url.searchParams.delete("gallery");
+  if (page === 1) {
+    url.searchParams.delete("page");
+  } else {
+    url.searchParams.set("page", page);
+  }
+  return url;
+}
+
+function renderPagination() {
+  if (pageCount <= 1) return;
+
+  for (let page = 1; page <= pageCount; page++) {
+    const link = document.createElement("a");
+    link.href = galleryPageUrl(page);
+    link.textContent = page;
+    link.setAttribute("aria-label", `Page ${page}`);
+    if (page === currentPage) link.setAttribute("aria-current", "page");
+    pagination.appendChild(link);
+  }
+  pagination.hidden = false;
+}
+
+function openGallery(i) {
   if (!modal.classList.contains("open")) {
-    galleryOpener = opener;
+    galleryOpener = grid.children[i - pageStart];
     previousBodyOverflow = document.body.style.overflow;
   }
   currentGallery = i;
   currentImage = 0;
-  const url = new URL(window.location);
+  const url = galleryPageUrl(currentPage);
   url.searchParams.set("gallery", galleries[i].slug);
   window.history.replaceState({}, "", url);
   renderGallery();
@@ -614,11 +729,14 @@ document.addEventListener("keydown", (e) => {
   }
 });
 
-renderGrid();
-
-const initialGallery = new URLSearchParams(window.location.search).get("gallery");
-if (initialGallery) {
-  const initialIndex = galleries.findIndex((g) => g.slug === initialGallery);
-  if (initialIndex >= 0) openGallery(initialIndex);
+if (currentPage === 1 && grid.children.length > 0) {
+  Array.from(grid.children).forEach((card, i) => {
+    card.addEventListener("click", () => openGallery(i));
+  });
+} else {
+  renderGrid();
 }
+renderPagination();
+
+if (initialIndex >= 0) openGallery(initialIndex);
 </script>

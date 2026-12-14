@@ -182,6 +182,9 @@
 <!-- Load Common JS -->
 <script src="{{ '/assets/js/no_defer.js' | relative_url | bust_file_cache }}"></script>
 <script defer src="{{ '/assets/js/common.js' | relative_url | bust_file_cache }}"></script>
+{% if page.protect_photos %}
+  <script defer src="{{ '/assets/js/photo-protection.js' | relative_url | bust_file_cache }}"></script>
+{% endif %}
 <script defer src="{{ '/assets/js/copy_code.js' | relative_url | bust_file_cache }}" type="text/javascript"></script>
 
 <!-- Jupyter Open External Links New Tab -->
@@ -324,4 +327,16 @@
 
 {% if site.newsletter.enabled %}
   <script defer src="{{ '/assets/js/newsletter.js' | relative_url | bust_file_cache }}"></script>
+{% endif %}
+
+{% if site.feedpulse_site_id %}
+  {% assign feedpulse_domain = site.feedpulse_domain | default: site.url | remove: "https://" | remove: "http://" | split: "/" | first | downcase %}
+  <script defer src="{{ '/assets/maps/d3-array.min.js' | relative_url }}"></script>
+  <script defer src="{{ '/assets/maps/d3-geo.min.js' | relative_url }}"></script>
+  <script
+    defer
+    src="{{ '/assets/js/visitor-dashboard.js' | relative_url }}"
+    data-feedpulse-site-id="{{ site.feedpulse_site_id }}"
+    data-feedpulse-domain="{{ feedpulse_domain }}"
+  ></script>
 {% endif %}
