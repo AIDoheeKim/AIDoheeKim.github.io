@@ -1,5 +1,5 @@
 {% if data[0] == 'publications' %}
-  <p class="card-text small">* Co-first authors; † Co-corresponding authors.</p>
+  <p class="card-text small">* Co-first authors; † Corresponding author(s).</p>
 {% endif %}
 {% assign publication_groups = data[1] | group_by: 'category' %}
 {% for group in publication_groups %}
