@@ -32,7 +32,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "CV",
-          description: "Updated December 7, 2026.",
+          description: "Updated December 15, 2026.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
@@ -123,6 +123,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_kdbc_2026/";
+            },},{id: "news-학교급식-잔반과-탄소배출-저감-연구-waste-management-게재",
+          title: '학교급식 잔반과 탄소배출 저감 연구, Waste Management 게재',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_waste_management_2026/";
             },},{id: "projects-",
           title: '',
           description: "첨단산업 인재양성 부트캠프사업(인공지능분야)",
