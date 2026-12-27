@@ -123,6 +123,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_kdbc_2026/";
+            },},{id: "news-하우진-학생이-참여한-oops-spotters-팀-제2회-apctt-국제-해커톤-ux상-수상",
+          title: '하우진 학생이 참여한 ‘Oops Spotters’ 팀, 제2회 APCTT 국제 해커톤 UX상 수상',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_apctt_hackathon_award_2026/";
             },},{id: "projects-",
           title: '',
           description: "첨단산업 인재양성 부트캠프사업(인공지능분야)",
