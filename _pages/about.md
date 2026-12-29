@@ -68,135 +68,86 @@ html[data-theme="dark"] {
   --dolab-partner-logo-filter: brightness(0) invert(1);
 }
 
-/* Network hero */
-.container[role="main"] {
-  margin-top: 0 !important;
-}
-
-.post-header {
-  display: none;
-}
-
+/* Hero */
 .dolab-hero {
-  --hero-ink: #112f49;
-  --hero-blue: #087db9;
-  --hero-copy: #405970;
-  --hero-wash: #e3f4ff;
-  position: relative;
-  isolation: isolate;
-  display: grid;
-  grid-template-columns: 43% 57%;
+  display: flex;
   align-items: center;
-  min-height: clamp(455px, 53vh, 560px);
-  padding: 64px 0;
+  justify-content: space-between;
+  gap: 60px;
+  padding: 90px 0 70px;
+  border-bottom: 1px solid var(--global-divider-color);
   margin-bottom: 36px;
 }
 
-html[data-theme="dark"] .dolab-hero {
-  --hero-ink: #f1f7ff;
-  --hero-blue: #69caff;
-  --hero-copy: #c2d5e6;
-  --hero-wash: #11304a;
-}
-
-.dolab-field {
-  position: absolute;
-  z-index: -1;
-  inset: 0 auto 0 50%;
-  transform: translateX(-50%);
-  width: 100vw;
-  background: radial-gradient(ellipse 49% 90% at 79% 38%, var(--hero-wash), transparent 100%),
-              linear-gradient(12deg, var(--hero-wash), transparent 30%);
-  border-bottom: 1px solid var(--global-divider-color);
-}
-
-.dolab-field canvas {
-  display: block;
-  width: 100%;
-  height: 100%;
-}
-
-.hero-left .hero-univ {
-  display: flex;
-  gap: 12px;
-  align-items: center;
-  margin: 0 0 20px;
-  font: 600 14px/1.45 'Paperozi_SemiBold', sans-serif;
-  color: var(--hero-copy);
-}
-
-.hero-univ::before {
-  content: "";
-  width: 26px;
-  height: 2px;
-  background: var(--hero-blue);
+.hero-left {
+  flex: 1;
 }
 
 .hero-left h1 {
-  margin: 0 0 20px;
-  color: var(--hero-ink);
-  font: 700 clamp(46px, 5.1vw, 64px)/1.06 'Paperozi_SemiBold', sans-serif;
-  letter-spacing: -0.045em;
+  font-size: 42px;
+  font-weight: 800;
+  color: var(--global-text-color);
+  line-height: 1.2;
+  margin: 0 0 12px 0;
+  background: none !important;
+  padding: 0 !important;
+}
+.hero-left .hero-pronunciation {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--global-text-color-light);
+  margin: -4px 0 16px 0;
+  letter-spacing: 0.02em;
 }
 
-.hero-left h1 span {
-  color: var(--hero-blue);
-  font: inherit;
+.hero-left .hero-univ {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--global-text-color-light);
+  margin: 0 0 24px 0;
+  line-height: 1.25;
+}
+
+.hero-left .hero-univ span {
   display: block;
+  color: var(--global-text-color-light) !important;
+}
+
+.hero-left .hero-univ .univ-indent {
+  padding-left: 28px;
 }
 
 .hero-left .hero-tagline {
-  color: var(--hero-copy);
   font-size: 16px;
-  line-height: 1.65;
+  color: var(--dolab-muted-text-color);
+  line-height: 1.7;
   margin: 0;
 }
 
-.hero-right picture, .hero-right img {
+.hero-left .hero-tagline span {
+  display: block;
+}
+
+.hero-right {
+  flex: 1.5;
+  min-width: 0;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.hero-right picture {
   display: block;
   width: 100%;
-  height: auto;
+  max-width: 900px;
 }
 
 .hero-right img {
-  filter: var(--dolab-logo-filter);
-}
-
-.network-toggle {
-  position: absolute;
-  right: 0;
-  bottom: 18px;
-  width: 36px;
-  height: 36px;
-  padding: 0;
-  border-radius: 50%;
-  border: 1px solid var(--global-divider-color);
-  background: var(--global-bg-color);
-  color: var(--hero-copy);
-  cursor: pointer;
-}
-
-.network-toggle:hover, .network-toggle:focus-visible {
-  color: var(--hero-blue);
-  border-color: currentColor;
-}
-
-.network-toggle::before {
   display: block;
-  content: "";
-  margin: auto;
-  width: 9px;
-  height: 11px;
-  border-inline: 3px solid currentColor;
-}
-
-.network-toggle[data-paused="true"]::before {
-  width: 0;
-  height: 0;
-  transform: translateX(1px);
-  border: 6px solid transparent;
-  border-left: 9px solid currentColor;
-  border-right: 0;
+  max-width: 900px;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  filter: var(--dolab-logo-filter);
 }
 
 /* Section */
@@ -454,40 +405,13 @@ html[data-theme="dark"] .partner-logo.lg-electronics img {
 
 @media (max-width: 768px) {
   .dolab-hero {
-    grid-template-columns: 1fr;
-    justify-items: center;
-    text-align: center;
-    padding: 48px 0 36px;
-    gap: 14px;
-  }
-
-  .hero-left .hero-univ {
-    justify-content: center;
-    font-size: 13px;
-    margin-bottom: 14px;
-  }
-
-  .hero-univ::before {
-    display: none;
-  }
-
-  .hero-left h1 {
-    font-size: clamp(32px, 9vw, 51px);
-    margin-bottom: 14px;
-    line-height: 1.13;
-    text-wrap: balance;
-  }
-
-  .hero-left h1 span {
-    display: inline;
-  }
-
-  .hero-left .hero-tagline {
-    font-size: 14px;
+    flex-direction: column;
+    padding: 60px 0;
   }
 
   .hero-right {
-    width: min(100%, 400px);
+    width: 100%;
+    justify-content: center;
   }
 
   .research-grid {
@@ -502,18 +426,22 @@ html[data-theme="dark"] .partner-logo.lg-electronics img {
 
 <!-- Hero -->
 <div class="dolab-hero">
-  <div class="dolab-field" aria-hidden="true"><canvas id="dolab-network"></canvas></div>
   <div class="hero-left">
-    <p class="hero-univ">Changwon National University</p>
-    <h1>Data <span>Optimization</span> Lab</h1>
-    <p class="hero-tagline">Optimizing the Real World through<br>Data-Driven Intelligence</p>
+    <h1>Data Optimization Lab</h1>
+    <p class="hero-pronunciation"></p>
+    <p class="hero-univ">
+      <span>@ Changwon National</span>
+      <span class="univ-indent">University</span>
+    </p>
+    <p class="hero-tagline">
+      <span>Optimizing the Real World through</span>
+      <span>Data-Driven Intelligence</span>
+    </p>
   </div>
   <div class="hero-right">
     {% include responsive_image.liquid path="/assets/img/dolab-logo-wide.png" alt="DOLab — Data Optimization Lab" width="1050" height="600" sizes="(max-width: 768px) 100vw, 540px" loading="eager" cache_bust=true %}
   </div>
-  <button type="button" class="network-toggle" aria-label="Pause network animation" hidden></button>
 </div>
-<script defer src="{{ '/assets/js/dolab-network.js' | relative_url | bust_file_cache }}"></script>
 
 <!-- Partners marquee -->
 <div class="dolab-section partners-section">
