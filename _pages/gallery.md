@@ -7,6 +7,19 @@ nav: true
 nav_order: 8
 protect_photos: true
 galleries:
+  - slug: dolab-fleece-2026
+    title: DOLab’s New Fleece Jackets
+    date: December 29, 2026
+    sortDate: "2026-12-29"
+    location: Changwon National University
+    tag: Lab Events
+    desc: 올겨울 DOLab 단체복은 포근한 베이지색 플리스입니다. 다 같이 새 단체복을 입고 기념사진을 찍었습니다!
+    images:
+      - /assets/img/gallery/dolab_fleece_2026_1.jpg
+      - /assets/img/gallery/dolab_fleece_2026_2.jpg
+      - /assets/img/gallery/dolab_fleece_2026_3.jpg
+      - /assets/img/gallery/dolab_fleece_2026_4.jpg
+
   - slug: sangmin-jo-farewell-2026
     title: Sangmin Jo’s Farewell Dinner
     date: December 28, 2026
@@ -261,6 +274,10 @@ html[data-theme="dark"] {
   object-position: center;
   display: block;
   background: var(--gallery-surface-muted);
+}
+
+.gallery-image[src$="/dolab_fleece_2026_1.jpg"] {
+  object-position: center 30%;
 }
 
 .gallery-image[src$="/sangmin_jo_farewell_2026_1.jpg"] {
