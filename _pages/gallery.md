@@ -263,6 +263,10 @@ html[data-theme="dark"] {
   background: var(--gallery-surface-muted);
 }
 
+.gallery-image[src$="/sangmin_jo_farewell_2026_1.jpg"] {
+  object-position: center top;
+}
+
 .gallery-info {
   display: block;
   width: 100%;
