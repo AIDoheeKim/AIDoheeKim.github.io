@@ -642,8 +642,10 @@ jsonresume:
   - publications
   - conferences
   - patents
+  - technology_transfer
   - projects
   - volunteer
+  - invited_talks
   - awards
   - certificates
   - skills

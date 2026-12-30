@@ -301,8 +301,8 @@
     {
       "organization": "KIISE Data Society of Korea (KDS)",
       "position": "Board Member",
-      "startDate": "",
-      "endDate": "",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
       "summary": ""
     },
     {
@@ -346,6 +346,20 @@
       "startDate": "",
       "endDate": "",
       "summary": ""
+    }
+  ],
+  "invited_talks": [
+    {
+      "organization": "Republic of Korea Navy Education and Training Command and the 5th Research Institute of the Agency for Defense Development (ADD)",
+      "position": "Invited Talk at a Joint Seminar",
+      "startDate": "2026-09-10",
+      "endDate": "2026-09-10"
+    },
+    {
+      "organization": "909th Education and Training Squadron, Republic of Korea Navy Submarine Command",
+      "position": "Invited Lecture",
+      "startDate": "2026-07-29",
+      "endDate": "2026-07-29"
     }
   ],
   "publications": [
@@ -839,6 +853,22 @@
     },
     {
       "category": "Domestic",
+      "releaseDate": "2026-11",
+      "name": "Building a Database for Retrieving Maritime Law Provisions Based on Navigational Context",
+      "publisher": "28th Korean DataBase Conference (KDBC 2026)",
+      "summary": "Dohee Kim (corresponding author)",
+      "url": "/publications/#kdbc2026maritimelaw"
+    },
+    {
+      "category": "Domestic",
+      "releaseDate": "2026-06",
+      "name": "Predicting Container Freight Rate (SCFI) Resilience to Global Supply Chain Shocks and Proposing Response Strategies",
+      "publisher": "2026 KIIE Joint Spring Conference",
+      "summary": "Dohee Kim (corresponding author)",
+      "url": "/publications/#kiie2026scfi"
+    },
+    {
+      "category": "Domestic",
       "releaseDate": "2025",
       "name": "Improving AGV Operational Efficiency through a Workload-Based Dynamic Charging Optimization Strategy",
       "publisher": "Proceedings of the KIIE Fall Conference",
@@ -1212,6 +1242,20 @@
           "date": "2020-12-21"
         }
       ]
+    }
+  ],
+  "technology_transfer": [
+    {
+      "name": "QC Planning Algorithm for Determining the Optimal Number of Cargo Handling Machines",
+      "nameKo": "하역 장비의 최적 투입 대수 제안을 위한 QC 계획 생성 알고리즘"
+    },
+    {
+      "name": "Automated Production Planning for Intelligent Supply Chains",
+      "nameKo": "공급망 지능화를 위한 생산계획 생성 자동화 기술"
+    },
+    {
+      "name": "Production Planning Using a Genetic Algorithm",
+      "nameKo": "유전 알고리즘 기반 생산 계획 생성 기술"
     }
   ],
   "projects": [

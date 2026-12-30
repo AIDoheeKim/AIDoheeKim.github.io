@@ -5,7 +5,7 @@ title: CV
 nav: true
 nav_order: 5
 cv_pdf: CV_DoheeKim.pdf # you can also use external links here
-description: "Updated December 27, 2026."
+description: "Updated December 30, 2026."
 cv_section_titles:
   basics: General Information
   interests: Research Interests
@@ -13,9 +13,11 @@ cv_section_titles:
   education: Education
   awards: Awards and Honors
   volunteer: Academic and Professional Services
+  invited_talks: Invited Talks & Seminars
   publications: Journal Publications
   conferences: Conference Presentations and Proceedings
   patents: Patents
+  technology_transfer: Technology Transfer
   projects: Research Projects
 toc:
   sidebar: left
