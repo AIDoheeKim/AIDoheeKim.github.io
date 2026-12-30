@@ -7,6 +7,19 @@ nav: true
 nav_order: 8
 protect_photos: true
 galleries:
+  - slug: sangmin-jo-farewell-2026
+    title: Sangmin Jo’s Farewell Dinner
+    date: December 28, 2026
+    sortDate: "2026-12-28"
+    location: Changwon, South Korea
+    tag: Lab Events
+    desc: 조상민 선배님, 그동안 함께해 주셔서 감사합니다. 앞으로도 DOLab 식구들이 늘 응원하겠습니다!
+    images:
+      - /assets/img/gallery/sangmin_jo_farewell_2026_3.jpg
+      - /assets/img/gallery/sangmin_jo_farewell_2026_2.jpg
+      - /assets/img/gallery/sangmin_jo_farewell_2026_1.jpg
+      - /assets/img/gallery/sangmin_jo_farewell_2026_4.jpg
+
   - slug: kdbc-2026
     title: KDBC 2026
     date: November 13–14, 2026
