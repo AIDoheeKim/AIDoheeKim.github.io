@@ -44,6 +44,18 @@ galleries:
       - /assets/img/gallery/rok_navy_hanwha_2026_1.jpg
       - /assets/img/gallery/rok_navy_hanwha_2026_2.jpg
 
+  - slug: jeju-fall-conference-2026
+    title: 2026 한국기계가공학회 추계학술대회
+    date: November 26–28, 2026
+    sortDate: "2026-11-26"
+    location: Grand Hyatt Jeju
+    tag: Conference
+    desc: DOLab 구성원들이 제주 그랜드하얏트에서 열린 한국기계가공학회 추계학술대회에 참가했습니다.
+    images:
+      - /assets/img/gallery/jeju_fall_2026_1.jpg
+      - /assets/img/gallery/jeju_fall_2026_2.jpg
+      - /assets/img/gallery/jeju_fall_2026_3.png
+
   - slug: kdbc-2026
     title: KDBC 2026
     date: November 13–14, 2026
@@ -299,11 +311,20 @@ html[data-theme="dark"] {
   object-position: center 40%;
 }
 
+.gallery-image[src$="/jeju_fall_2026_1.jpg"] {
+  object-position: center 38%;
+}
+
 .gallery-info {
   display: block;
   width: 100%;
   box-sizing: border-box;
   padding: 1rem;
+}
+
+.gallery-name,
+.gallery-modal-title {
+  word-break: keep-all;
 }
 
 .gallery-name {
