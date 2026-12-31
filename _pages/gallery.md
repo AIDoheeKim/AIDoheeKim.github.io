@@ -33,6 +33,17 @@ galleries:
       - /assets/img/gallery/sangmin_jo_farewell_2026_3.jpg
       - /assets/img/gallery/sangmin_jo_farewell_2026_4.jpg
 
+  - slug: rok-navy-hanwha-lab-tour-2026
+    title: ROK Navy & Hanwha Systems Visit DOLab
+    date: December 17, 2026
+    sortDate: "2026-12-17"
+    location: DOLab, Changwon National University
+    tag: Lab Events
+    desc: 대한민국 해군과 한화시스템 관계자분들이 국립창원대학교 데이터최적화연구실(DOLab)을 둘러보셨습니다.
+    images:
+      - /assets/img/gallery/rok_navy_hanwha_2026_1.jpg
+      - /assets/img/gallery/rok_navy_hanwha_2026_2.jpg
+
   - slug: kdbc-2026
     title: KDBC 2026
     date: November 13–14, 2026
@@ -282,6 +293,10 @@ html[data-theme="dark"] {
 
 .gallery-image[src$="/sangmin_jo_farewell_2026_1.jpg"] {
   object-position: center top;
+}
+
+.gallery-image[src$="/rok_navy_hanwha_2026_1.jpg"] {
+  object-position: center 40%;
 }
 
 .gallery-info {
