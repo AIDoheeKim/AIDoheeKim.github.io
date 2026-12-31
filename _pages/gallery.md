@@ -86,6 +86,16 @@ galleries:
       - /assets/img/gallery/hanwha_systems_2026_2.jpg
       - /assets/img/gallery/hanwha_systems_2026_1.jpg
 
+  - slug: informs-2026
+    title: 2026 INFORMS Annual Meeting
+    date: November 1–4, 2026
+    sortDate: "2026-11-01"
+    location: San Francisco, California, USA
+    tag: Conference
+    desc: DOLab은 미국 샌프란시스코에서 열린 INFORMS 연례학회에서 “Personalized AC Schedule Recommendation Using JEPA-Based Trace Clustering”을 발표했습니다.
+    images:
+      - /assets/img/gallery/informs_2026_1.jpg
+
   - slug: dax-innovation-talk-concert-2026
     title: D.AX Innovation Talk Concert
     date: October 19, 2026
@@ -313,6 +323,10 @@ html[data-theme="dark"] {
 
 .gallery-image[src$="/jeju_fall_2026_1.jpg"] {
   object-position: center 38%;
+}
+
+.gallery-image[src$="/informs_2026_1.jpg"] {
+  object-position: center 20%;
 }
 
 .gallery-info {
@@ -567,8 +581,10 @@ html[data-theme="dark"] {
       <div class="gallery-modal-label">Location</div>
       <div id="modalLocation"></div>
 
-      <div class="gallery-modal-label">Images</div>
-      <div class="gallery-thumbs" id="modalThumbs"></div>
+      <div id="galleryImagePicker">
+        <div class="gallery-modal-label">Images</div>
+        <div class="gallery-thumbs" id="modalThumbs"></div>
+      </div>
     </div>
 
   </div>
@@ -728,6 +744,9 @@ function renderGallery() {
   document.getElementById("modalDate").innerText = g.date;
   document.getElementById("modalDesc").innerText = g.desc;
   document.getElementById("modalLocation").innerText = g.location;
+  document.querySelectorAll("#galleryModal .gallery-arrow, #imageCount, #galleryImagePicker").forEach(control => {
+    control.hidden = g.images.length === 1;
+  });
   const thumbs = document.getElementById("modalThumbs");
   thumbs.replaceChildren();
 
